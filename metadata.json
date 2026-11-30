@@ -1,0 +1,6 @@
+{
+  "name": "USB Cast TV",
+  "description": "Aplikasi mirroring layar HP ke TV via kabel USB-C HDMI dan OTG dengan kontrol sentuh, mode presentasi laser, rekam MP4, dan profil TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

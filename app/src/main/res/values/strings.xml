@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">USB Cast TV</string>
+    <string name="notif_channel_mirroring">Sesi Mirroring USB Cast</string>
+    <string name="notif_channel_schedule">Pengingat Jadwal Mirroring</string>
+    <string name="notif_mirroring_title">Mirroring Layar ke TV Aktif</string>
+    <string name="notif_mirroring_text">Menampilkan layar HP ke TV via USB/HDMI. Ketuk untuk kontrol.</string>
+    <string name="action_stop_mirroring">Berhenti</string>
+    <string name="cd_hero_banner">Ilustrasi koneksi HP ke TV menggunakan kabel USB-C ke HDMI</string>
+    <string name="cd_cable_diagram">Diagram panduan kabel USB-C HDMI langsung dan USB-C OTG Hub</string>
+</resources>

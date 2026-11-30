@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Empty filter matches common USB display/capture/OTG classes when device attaches -->
+    <usb-device />
+</resources>
